@@ -1,0 +1,7 @@
+EOS Version: 0.1.0-alpha.3
+RuneLite Version: 1.12.32-SNAPSHOT
+Commit: 6448c0a1a86d
+Branch: robconverge/client-framework
+Jar: client-1.12.32-SNAPSHOT-shaded.jar
+Built: 2026-07-13T10:41:53.6974817Z
+

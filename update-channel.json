@@ -1,0 +1,8 @@
+{
+    "schema":  2,
+    "manifestUrl":  "https://robconverge-cpu.github.io/eos-client-updates/manifest.json",
+    "manifestSignatureUrl":  "https://robconverge-cpu.github.io/eos-client-updates/manifest.json.sig",
+    "trustedPublicKeyFile":  "release-public-key.xml",
+    "requireSignature":  true,
+    "requireOnline":  false
+}

@@ -1,0 +1,119 @@
+{
+    "schema":  2,
+    "name":  "EOS Client",
+    "version":  "0.1.0-alpha.3",
+    "runeliteVersion":  "1.12.32-SNAPSHOT",
+    "commit":  "6448c0a1a86d",
+    "branch":  "robconverge/client-framework",
+    "remote":  "https://github.com/robconverge-cpu/eos-client",
+    "builtAt":  "2026-07-13T10:41:54.4173698Z",
+    "minimumJava":  "11",
+    "files":  [
+                  {
+                      "file":  "EOS Client.exe",
+                      "installTarget":  "app",
+                      "size":  5632,
+                      "sha256":  "920d5bdc9b9e4440910d0911f7339ce5d5ac93c41ad460b0d942454f8ea2f3ee",
+                      "optional":  true,
+                      "url":  "https://robconverge-cpu.github.io/eos-client-updates/EOS%20Client.exe"
+                  },
+                  {
+                      "file":  "EOS Release Verifier.exe",
+                      "installTarget":  "app",
+                      "size":  4608,
+                      "sha256":  "9d527c84b7679d2d2f9aa2cba2699b4c5a00892e2c1418825c743e76b1bea6a6",
+                      "url":  "https://robconverge-cpu.github.io/eos-client-updates/EOS%20Release%20Verifier.exe"
+                  },
+                  {
+                      "file":  "eos-launch.ps1",
+                      "installTarget":  "app",
+                      "size":  3025,
+                      "sha256":  "67106391ceee60ed33b2e398e33591aa440c0d0fcb17edbac624e5e7a486469a",
+                      "url":  "https://robconverge-cpu.github.io/eos-client-updates/eos-launch.ps1"
+                  },
+                  {
+                      "file":  "EOS Client Updater.ps1",
+                      "installTarget":  "app",
+                      "size":  12169,
+                      "sha256":  "7ee41d34f1119460a3d56749d8454679dfbf76f7ae0ba310127b75f5383da71e",
+                      "url":  "https://robconverge-cpu.github.io/eos-client-updates/EOS%20Client%20Updater.ps1"
+                  },
+                  {
+                      "file":  "EOS Client Rollback.ps1",
+                      "installTarget":  "app",
+                      "size":  1219,
+                      "sha256":  "f36f63cc9295be8895c88c15de292a350e8566230d6ef9708ab83b1f09fac4d1",
+                      "url":  "https://robconverge-cpu.github.io/eos-client-updates/EOS%20Client%20Rollback.ps1"
+                  },
+                  {
+                      "file":  "Install EOS Client.ps1",
+                      "installTarget":  "app",
+                      "size":  1807,
+                      "sha256":  "b7b27a5e486dc3ae1b74c3d79d9b5a3884d05b2bdfb8eb2c60db20ae1532f3c1",
+                      "url":  "https://robconverge-cpu.github.io/eos-client-updates/Install%20EOS%20Client.ps1"
+                  },
+                  {
+                      "file":  "update-channel.json",
+                      "installTarget":  "app",
+                      "size":  335,
+                      "sha256":  "d421f70a811e1941a28e1c6e7ae98273acc9b829d87a968031904f261b5c97f8",
+                      "url":  "https://robconverge-cpu.github.io/eos-client-updates/update-channel.json"
+                  },
+                  {
+                      "file":  "EOS Client.ico",
+                      "installTarget":  "app",
+                      "size":  58329,
+                      "sha256":  "b67d5a8f407a944288d2cbadd26d82d76a1d63414f62473dd201bca10d63e5fd",
+                      "url":  "https://robconverge-cpu.github.io/eos-client-updates/EOS%20Client.ico"
+                  },
+                  {
+                      "file":  "EOS Client.jar",
+                      "installTarget":  "app",
+                      "size":  31532805,
+                      "sha256":  "51ccbf4739a9f368a3eff7ae287ebdfed8b6d31bd6b9c5650bb961b52dfe80a9",
+                      "url":  "https://robconverge-cpu.github.io/eos-client-updates/EOS%20Client.jar"
+                  },
+                  {
+                      "file":  "VERSION.txt",
+                      "installTarget":  "app",
+                      "size":  204,
+                      "sha256":  "0dcf4336fc92617f214d87962f1fdaa672faff902cbd8eb009762818a35565ac",
+                      "url":  "https://robconverge-cpu.github.io/eos-client-updates/VERSION.txt"
+                  },
+                  {
+                      "file":  "THIRD_PARTY_NOTICES.txt",
+                      "installTarget":  "app",
+                      "size":  1537,
+                      "sha256":  "7bdfe15f0549848c5888062f8d5d53a0311a0e51ae1b97462b6ec9e3eb8bc3a5",
+                      "url":  "https://robconverge-cpu.github.io/eos-client-updates/THIRD_PARTY_NOTICES.txt"
+                  },
+                  {
+                      "file":  "release-public-key.xml",
+                      "installTarget":  "app",
+                      "size":  586,
+                      "sha256":  "c4e223c15b88c04e2b6110204302aa35ff1dacf4f84c5f8c5dfc6901602b1b45",
+                      "url":  "https://robconverge-cpu.github.io/eos-client-updates/release-public-key.xml"
+                  },
+                  {
+                      "file":  "workbench.jar",
+                      "installTarget":  "sideload",
+                      "size":  74182,
+                      "sha256":  "4ff21b63e1d0d73817e12a83f6a2b0e635df3988fafca3afc6be0dd2102d3e22",
+                      "url":  "https://robconverge-cpu.github.io/eos-client-updates/workbench.jar"
+                  },
+                  {
+                      "file":  "woodcutter.jar",
+                      "installTarget":  "sideload",
+                      "size":  39907,
+                      "sha256":  "e66b46fbdd97aa2da79920ae5c4eee1775bd104652bd5cf8612e3974d1e70122",
+                      "url":  "https://robconverge-cpu.github.io/eos-client-updates/woodcutter.jar"
+                  },
+                  {
+                      "file":  "navigationlab.jar",
+                      "installTarget":  "sideload",
+                      "size":  12998,
+                      "sha256":  "86b87ccb64832575f8c24523cf366ed86605dca0892b5bf5aa19659569175887",
+                      "url":  "https://robconverge-cpu.github.io/eos-client-updates/navigationlab.jar"
+                  }
+              ]
+}

@@ -1,0 +1,9 @@
+{
+    "schema":  1,
+    "version":  "0.1.0-alpha.3",
+    "commit":  "6448c0a1a86d",
+    "publishedAt":  "2026-07-13T10:42:12.6709531Z",
+    "manifest":  "manifest.json",
+    "signature":  "manifest.json.sig",
+    "archive":  "EOS-Client-0.1.0-alpha.3-windows.zip"
+}
